@@ -1,7 +1,7 @@
 import type { StackLevel } from "@/types";
 
 
-export const marqueeStack = ["Next.js", "React", "TypeScript", "Tailwind", "GSAP", "Redux", "Python", "Three.js"];
+export const marqueeStack = ["Next.js", "React", "TypeScript", "Python", "Django", "PostgreSQL", "Tailwind", "GSAP", "Three.js"];
 
 
 export const arsenal: StackLevel[] = [
@@ -16,11 +16,11 @@ export const arsenal: StackLevel[] = [
   },
   {
     level: "Working",
-    items: [{ name: "JavaScript" }, { name: "GSAP" }, { name: "Redux Toolkit" }, { name: "REST APIs" }, { name: "Styled Components" }, { name: "Git" }],
+    items: [{ name: "Python" }, { name: "Django" }, { name: "Django REST Framework" }, { name: "PostgreSQL" }, { name: "JavaScript" }, { name: "GSAP" }, { name: "Redux Toolkit" }, { name: "REST APIs" }, { name: "Styled Components" }, { name: "Git" }],
   },
   {
     level: "Familiar",
-    items: [{ name: "Python" }, { name: "Testing Library" }, { name: "Cypress" }, { name: "Jest" }, { name: "Prisma" }, { name: "Sass" }, { name: "Vue" }, { name: "Figma" }],
+    items: [{ name: "Playwright" }, { name: "Vitest" }, { name: "Testing Library" }, { name: "Celery" }, { name: "Docker" }, { name: "Prisma" }, { name: "Cypress" }, { name: "Jest" }, { name: "Sass" }, { name: "Vue" }, { name: "Figma" }],
   },
   {
     level: "Learning",

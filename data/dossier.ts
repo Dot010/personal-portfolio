@@ -38,7 +38,7 @@ export const goals: Goal[] = [
 ];
 
 export const record: RecordItem[] = [
-  { title: "5 projects live", detail: "Deployed on Vercel", state: "Shipped" },
+  { title: "6 projects live", detail: "Deployed on Vercel", state: "Shipped" },
   { title: "Dev Full Stack Python", detail: "EBAC — certificate in progress", state: "Now" },
   { title: "First open-source PR", detail: "Goal for 2026", state: "Next" },
 ];
